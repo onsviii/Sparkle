@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">Sparkle</string>
+
+    <string name="nav_detector">Детектор</string>
+    <string name="nav_stats">Статистика</string>
+    <string name="nav_history">Історія</string>
+
+    <string name="monitoring_activity">Моніторинг активності</string>
+    <string name="status_not_ready">Не готовий</string>
+    <string name="status_waiting">Очікування…</string>
+    <string name="status_monitoring">Моніторинг…</string>
+    <string name="confidence_format">Впевненість: %d%%</string>
+    <string name="confidence_default">Впевненість: 0%</string>
+    <string name="btn_start">ПОЧАТИ МОНІТОРИНГ</string>
+    <string name="btn_stop">ЗУПИНИТИ</string>
+    <string name="permission_needed">Потрібен дозвіл</string>
+    <string name="permission_desc">Для роботи сповіщень потрібен дозвіл</string>
+    <string name="dev_mode_enabled">Режим розробника!</string>
+
+    <string name="notification_channel_name">Sparkle Detector Service</string>
+    <string name="notification_title">Sparkle працює</string>
+    <string name="notification_text">Аналіз рухів у фоновому режимі…</string>
+
+    <string name="stats_title">Статистика за сьогодні</string>
+    <string name="total_time_format">Всього часу: %s</string>
+    <string name="total_time_default">Всього часу: 0 хв</string>
+    <string name="time_placeholder">00:00</string>
+    <string name="time_fmt_hours_min">%02d год %02d хв</string>
+    <string name="time_fmt_min_sec">%02d хв %02d сек</string>
+
+    <string name="action_resting">Відпочинок</string>
+    <string name="action_sweeping">Підмітання</string>
+    <string name="action_wiping">Протирання</string>
+    <string name="action_vacuuming">Пилососіння</string>
+    <string name="action_trash">Винесення сміття</string>
+    <string name="action_unspecified">Невизначена активність</string>
+
+    <string name="dc_status_ready">Готовий</string>
+    <string name="dc_status_recording">ЗАПИС ТРИВАЄ... (%s)</string>
+    <string name="dc_status_selected">Обрано: %s</string>
+    <string name="dc_status_sensors_missing">Сенсори не знайдено!</string>
+    <string name="dc_save_cancel">Збереження скасовано</string>
+    <string name="dc_save_success">Дані збережено!</string>
+    <string name="dc_save_error">Помилка: %s</string>
+    <string name="dc_btn_start">ПОЧАТИ ЗАПИС</string>
+    <string name="dc_btn_stop">СТОП</string>
+    <string name="dc_btn_close">Закрити</string>
+</resources>

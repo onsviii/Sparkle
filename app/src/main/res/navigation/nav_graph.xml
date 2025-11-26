@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/detectorFragment">
+
+    <fragment
+        android:id="@+id/detectorFragment"
+        android:name="dev.svitiashchuk.sparkle.ui.DetectorFragment"
+        android:label="@string/nav_detector" />
+
+    <fragment
+        android:id="@+id/historyFragment"
+        android:name="dev.svitiashchuk.sparkle.ui.StatisticFragment"
+        android:label="@string/nav_history" />
+</navigation>

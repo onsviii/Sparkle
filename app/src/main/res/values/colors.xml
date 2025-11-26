@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="color_stop">#D32F2F</color>
+    <color name="color_record">#3F51B5</color>
+    <color name="card_bg_default">#FFFFFF</color>
+    <color name="card_stroke_default">#B0BEC5</color>
+    <color name="card_bg_selected">#BBDEFB</color>
+    <color name="card_stroke_selected">#1565C0</color>
+    <color name="text_primary">#212121</color>
+</resources>
+
